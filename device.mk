@@ -498,6 +498,9 @@ PRODUCT_CHARACTERISTICS := nosdcard
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
 
+# Standalone 5G
+PRODUCT_PACKAGES += QtiTelephonyServiceCompat
+
 # Telephony
 # Only the QSSI half of the QTI telephony component: its vendor half also
 # exports vendor/qcom/opensource/data-ipa-cfg-mgr, which clashes with the
