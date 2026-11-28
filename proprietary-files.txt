@@ -262,7 +262,7 @@ vendor/lib64/camera/node/com.nothing.node.bokehhdr.so
 vendor/lib64/camera/node/com.nothing.node.cfr.so
 vendor/lib64/camera/node/com.nothing.node.darkvision.so
 vendor/lib64/camera/node/com.nothing.node.dmp.so
-vendor/lib64/camera/node/com.nothing.node.filter.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.filter.so
 vendor/lib64/camera/node/com.nothing.node.frmselect.so
 vendor/lib64/camera/node/com.nothing.node.frt.so
 vendor/lib64/camera/node/com.nothing.node.jpeg.so
@@ -453,6 +453,8 @@ vendor/lib64/libmmcamera_mfnr.so
 vendor/lib64/libmmcamera_mfnr_t4.so
 vendor/lib64/libmmcamera_pdpc.so
 vendor/lib64/libmorpho_RapidEffect.so
+vendor/lib64/librender_lib.so
+vendor/lib64/libstmobile_effect.so
 vendor/lib64/libmpbase.so
 vendor/lib64/libnoteengine.so
 vendor/lib64/libntcamallocator.so
