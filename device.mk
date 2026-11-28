@@ -205,8 +205,9 @@ PRODUCT_PACKAGES += \
     librmnetctl
 
 
-# Device Extras & Doze
+# Device Extras, Assist Key & Doze
 PRODUCT_PACKAGES += \
+    AssistKey \
     DeviceExtras \
     NothingDoze
 
