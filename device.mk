@@ -194,6 +194,13 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libvmmem
 
+# Data
+PRODUCT_SOONG_NAMESPACES += \
+    vendor/qcom/opensource/dataservices
+
+PRODUCT_PACKAGES += \
+    librmnetctl
+
 # Dalvik
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
