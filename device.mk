@@ -252,7 +252,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     fstab.default \
     fstab.default.vendor_ramdisk \
-    fstab.zram.2g \
     init.aospa.perf.common.rc \
     init.aospa.perf.common.sh \
     init.asteroids.hw.rc \
