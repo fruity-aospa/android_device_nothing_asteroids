@@ -37,9 +37,6 @@ PRODUCT_COPY_FILES += \
 
 $(call inherit-product, vendor/nothing/asteroids/asteroids-vendor.mk)
 
-# Dolby (optional)
-$(call inherit-product-if-exists, hardware/dolby/dolby.mk)
-
 # A/B
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
 
@@ -313,6 +310,7 @@ PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore_V3.xml
 
 # Lights
+# Read by qti-display.mk during product config, before BoardConfig.mk loads.
 TARGET_EXCLUDES_QTI_LIGHTS := true
 $(call soong_config_set,nothing_glyph,device,phone3a)
 
