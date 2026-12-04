@@ -7,4 +7,6 @@
     <!-- Tune the launcher depth blur down from the 30dp default: 10dp keeps
          the depth effect subtle. Wallpaper zoom is unchanged. -->
     <dimen name="max_depth_blur_radius_enhanced">10dp</dimen>
+    <!-- Full-screen blur behind the app drawer drops frames on this GPU -->
+    <bool name="reduce_workspace_blur_usage">true</bool>
 </resources>
