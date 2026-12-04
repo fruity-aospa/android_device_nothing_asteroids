@@ -1314,11 +1314,11 @@ vendor/app/TxPwrAdmin/TxPwrAdmin.apk;EXTRACT_ONLY
 vendor/bin/hw/qcrilNrd
 vendor/bin/ATFWD-daemon
 vendor/bin/ks
-vendor/bin/qms;EXTRACT_ONLY
+vendor/bin/qms
 vendor/etc/default-permissions/vendor.qti.data.txpwradmin.xml;EXTRACT_ONLY
 vendor/etc/init/dcfd.rc;EXTRACT_ONLY
 vendor/etc/init/qcrilNrd.rc
-vendor/etc/init/qms.rc;EXTRACT_ONLY
+vendor/etc/init/qms.rc
 vendor/etc/qcril_database/upgrade/config/0006.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
 vendor/etc/qcril_database/upgrade/config/0007.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
 vendor/etc/qcril_database/upgrade/config/0008.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
@@ -1348,7 +1348,7 @@ vendor/etc/qcril_database/upgrade/other/0014_version_update_modules.sql;FILEGROU
 vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/qcril_database/upgrade/other/0016_version_update_ecc_table.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
-vendor/etc/seccomp_policy/qms.policy;EXTRACT_ONLY
+vendor/etc/seccomp_policy/qms.policy
 vendor/etc/vintf/manifest/android.hardware.radio.config.xml
 vendor/etc/vintf/manifest/android.hardware.radio.data.xml
 vendor/etc/vintf/manifest/android.hardware.radio.messaging.xml
@@ -1359,7 +1359,7 @@ vendor/etc/vintf/manifest/android.hardware.radio.sim.xml
 vendor/etc/vintf/manifest/android.hardware.radio.voice.xml
 vendor/etc/vintf/manifest/deviceinfo-saidl.xml
 vendor/etc/vintf/manifest/qcrilhook-saidl.xml
-vendor/etc/vintf/manifest/qms-saidl.xml;EXTRACT_ONLY
+vendor/etc/vintf/manifest/qms-saidl.xml
 vendor/etc/vintf/manifest/qtiradio-saidl.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.data.connectionaidl.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.radio.am.xml
@@ -1391,8 +1391,8 @@ vendor/lib64/libqcrildatactl.so
 vendor/lib64/libqcrildataqos.so
 vendor/lib64/libqdpr.so
 vendor/lib64/libqesdk2_0.so
-vendor/lib64/libqms.so;EXTRACT_ONLY
-vendor/lib64/libqms_client.so;EXTRACT_ONLY
+vendor/lib64/libqms.so
+vendor/lib64/libqms_client.so
 vendor/lib64/libqsh_ble_pb.so
 vendor/lib64/libril-db.so
 vendor/lib64/libril-legacy.so
