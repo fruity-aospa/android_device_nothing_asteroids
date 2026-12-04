@@ -40,9 +40,6 @@ $(call inherit-product, vendor/nothing/asteroids/asteroids-vendor.mk)
 # Dolby (optional)
 $(call inherit-product-if-exists, hardware/dolby/dolby.mk)
 
-# Weather provider for Launcher At a Glance; weather and location remain opt-in.
-PRODUCT_PACKAGES += OmniJaws
-
 # A/B
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.mk)
 
