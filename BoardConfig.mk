@@ -10,6 +10,9 @@ BUILD_BROKEN_PREBUILT_ELF_FILES := true
 include build/make/target/board/BoardConfigMainlineCommon.mk
 include vendor/nothing/asteroids/BoardConfigVendor.mk
 
+# OTAs do not carry system_other, so keep precompiled apps on their own partitions
+BOARD_USES_SYSTEM_OTHER_ODEX :=
+
 # A/B
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
