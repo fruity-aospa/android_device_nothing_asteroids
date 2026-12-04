@@ -235,19 +235,12 @@ include hardware/nothing/config.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
-ifneq ($(wildcard hardware/dolby/sepolicy/vendor),)
-BOARD_VENDOR_SEPOLICY_DIRS += hardware/dolby/sepolicy/vendor
-endif
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/public
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 
 # VINTF
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     $(DEVICE_PATH)/vintf/framework_matrix_nothing.xml
-ifneq ($(wildcard hardware/dolby/configs/vintf/dolby_framework_matrix.xml),)
-DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
-    hardware/dolby/configs/vintf/dolby_framework_matrix.xml
-endif
 DEVICE_MATRIX_FILE := device/qcom/vendor-common/compatibility_matrix.xml
 
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/vintf/manifest_volcano.xml
