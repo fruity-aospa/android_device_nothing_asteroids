@@ -17,3 +17,4 @@ ro.vendor.qspm.enable=false
 ro.product.property_source_order=odm,vendor,product,system_ext,system
 import /odm/etc/build_${ro.boot.hardware.sku}.prop
 
+debug.sf.auto_latch_unsignaled=0
