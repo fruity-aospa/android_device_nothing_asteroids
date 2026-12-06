@@ -20,9 +20,11 @@ public class NtFeaturesUtils {
     public static final int NTF_TETRIS = 64;
     public static final int NTF_ASTEROIDS = 80;
     public static final int NTF_ASTEROIDS_PLUS = 86;
+    public static final int NTF_IND = 88;
     public static final int NTF_JPN = 89;
     public static final int NTF_DRAGONITE = 110;
     public static final int NTF_BACKGROUND_RES_LIMIT = 115;
+    public static final int NTF_LINEAR_VIBRATOR = 139;
 
     private static final BitSet sFeatures;
 
@@ -34,7 +36,7 @@ public class NtFeaturesUtils {
         final String deviceDiffProp = SystemProperties.get("ro.vendor.nothing.feature.diff.device.Asteroids", "0");
         final String plusDiffProp = SystemProperties.get("ro.vendor.nothing.feature.diff.plus.Asteroids", "0");
 
-        int bitsetSize = maxLength(replace(fullProp),replace(productDiffProp),replace(deviceDiffProp)) * 4;
+        int bitsetSize = maxLength(replace(fullProp), replace(productDiffProp), replace(deviceDiffProp), replace(plusDiffProp)) * 4;
 
         sFeatures = new BitSet(bitsetSize);
 
