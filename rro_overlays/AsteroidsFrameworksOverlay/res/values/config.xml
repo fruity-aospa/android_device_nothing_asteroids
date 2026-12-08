@@ -389,6 +389,13 @@
          available on some devices. -->
     <bool name="config_enableHapticTextHandle">true</bool>
 
+    <!-- Per-level vibration scale factors for LOW / MEDIUM / HIGH -->
+    <string-array name="config_vibrationIntensityScaleFactors" translatable="false">
+        <item>0.5</item>
+        <item>0.8</item>
+        <item>1.0</item>
+    </string-array>
+
     <!-- Flag indicating whether we should enable smart battery. -->
     <bool name="config_smart_battery_available">true</bool>
     
