@@ -81,7 +81,27 @@
 
     <!-- Indicate available ColorDisplayManager.COLOR_MODE_xxx. -->
     <integer-array name="config_availableColorModes">
+        <item>3</item> <!-- COLOR_MODE_AUTOMATIC (Adaptive) -->
+        <item>260</item> <!-- Vendor calibration (Alive) -->
+        <item>2</item> <!-- COLOR_MODE_SATURATED -->
+        <item>1</item> <!-- COLOR_MODE_BOOSTED -->
+        <item>0</item> <!-- COLOR_MODE_NATURAL (Standard) -->
+    </integer-array>
+
+    <!-- Let SurfaceFlinger pick the appropriate composition dataspace dynamically
+         (COLOR_MODE_DEFAULT = 0) instead of clamping wide-gamut modes to sRGB. -->
+    <integer-array name="config_displayCompositionColorModes">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
         <item>260</item>
+    </integer-array>
+    <integer-array name="config_displayCompositionColorSpaces">
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
         <item>0</item>
     </integer-array>
 
