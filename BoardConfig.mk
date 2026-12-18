@@ -8,6 +8,9 @@ DEVICE_PATH := device/nothing/asteroids
 BUILD_BROKEN_PREBUILT_ELF_FILES := true
 
 include build/make/target/board/BoardConfigMainlineCommon.mk
+
+# Keep precompiled app code in the ROM itself: zips never carry system_other.
+BOARD_USES_SYSTEM_OTHER_ODEX :=
 include vendor/nothing/asteroids/BoardConfigVendor.mk
 
 # A/B

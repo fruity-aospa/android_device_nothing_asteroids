@@ -28,6 +28,10 @@ ro.camera.default_app_social_media_parity_enabled=true
 ro.camera.notify_nfc=1
 ro.camerax.extensions.enabled=true
 
+# Dexopt
+# Google apps are not compiled in the image, so compile their profiled code on first boot.
+pm.dexopt.first-boot=speed-profile
+
 # eUICC
 masterclear.allow_retain_esim_profiles_after_fdr=true
 
