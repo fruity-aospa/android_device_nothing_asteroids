@@ -242,9 +242,6 @@ PRODUCT_PACKAGES += \
     GlyphAdapter \
     ParanoidGlyph
 
-# Graphics
-PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
-
 # HIDL
 PRODUCT_PACKAGES += \
     android.hidl.allocator@1.0-service \
