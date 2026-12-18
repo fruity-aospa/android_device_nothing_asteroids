@@ -376,6 +376,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
     AsteroidsFrameworksOverlay \
+    AsteroidsHubOverlay \
     AsteroidsLauncherOverlay \
     AsteroidsMainlineWifiOverlay \
     AsteroidsProMainlineWifiOverlay \

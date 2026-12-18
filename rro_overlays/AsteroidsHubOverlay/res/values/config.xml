@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Paranoid Android
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Update server to ask for this device's builds. Takes the device name. -->
+    <string name="config_updateServerUrl" translatable="false">https://raw.githubusercontent.com/fruity-aospa/ota/main/%1$s</string>
+</resources>
