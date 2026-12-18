@@ -37,6 +37,7 @@ lib_fixups: lib_fixups_user_type = {
         'libpalclient',
         'libcamera_identity_shim',
         'libntcam_session_shim',
+        'libglyph_lights_shim',
     ): lib_fixup_remove,
     (
         'com.qualcomm.qti.dpm.api@1.0',
@@ -129,8 +130,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy',
     ): blob_fixup()
         .regex_replace(r'(?m)^(_llseek|getdents64): 1\n', ''),
-    'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
-        .add_line_if_missing('lseek: 1'),
     'vendor/etc/lvacfs_params/1mic/LVACFS_Configuration.txt': blob_fixup()
         .patch_file('audio/lvacfs_1mic_config.patch'),
     'vendor/etc/lvacfs_params/2mic/LVACFS_Configuration.txt': blob_fixup()
@@ -147,6 +146,8 @@ blob_fixups: blob_fixups_user_type = {
         'libtensorflowlite_c.so',
         'libtensorflowlite_c_vendor.so',
     ),
+    'vendor/bin/hw/vendor.qti.hardware.lights.service': blob_fixup()
+        .add_needed('libglyph_lights_shim.so'),
     'vendor/bin/hw/vendor.qti.camera.provider-service_64': blob_fixup()
         .add_needed('libntcam_session_shim.so')
         .add_needed('libcamera_identity_shim.so'),

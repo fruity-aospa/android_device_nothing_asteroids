@@ -1,5 +1,7 @@
 # Audio
 audio.offload.min.duration.secs=30
+audio.sys.noisy.broadcast.delay=500
+audio.sys.offload.pstimeout.secs=3
 audio.timecheck.timeout_duration_ms=8000
 media.stagefright.audio.deep=false
 ro.af.client_heap_size_kbyte=7168
@@ -21,10 +23,16 @@ bluetooth.profile.pbap.server.enabled=true
 bluetooth.device_id.vendor_id=0x001D
 
 # Camera
+media.recorder.show_manufacturer_and_model=true
+ro.camera.default_app_social_media_parity_enabled=true
+ro.camera.notify_nfc=1
 ro.camerax.extensions.enabled=true
 
 # eUICC
 masterclear.allow_retain_esim_profiles_after_fdr=true
+
+# Telephony
+ro.com.android.prov_mobiledata=true
 
 # Remote Key Provisioning (RKP)
 remote_provisioning.enable_rkpd=true

@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from the Nothing Phone 3a (C5.0-260915-2123).
+## are from the Nothing Phone 3a (C5.0-261209-1815).
 
 # ACDBs
 vendor/etc/acdbdata/ffv_models/ffv__5.0.1_0.1__3.0.0_0.0__eai_2.10_enpu3.pmd
@@ -163,7 +163,7 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
 
-# Camera - from C5.0-261106-1007
+# Camera
 odm/overlayfs_origin/base/etc/camera/camxoverridesettings.txt
 odm/overlayfs_origin/pro/etc/camera/camxoverridesettings.txt
 system_ext/etc/permissions/advancedSample_camera_extensions.xml
@@ -255,30 +255,30 @@ vendor/lib64/camera/components/com.vidhance.node.preview.so;DISABLE_DEPS
 vendor/lib64/camera/components/com.vidhance.node.video.so;DISABLE_DEPS
 vendor/lib64/camera/components/libdepthmapwrapper_itof.so
 vendor/lib64/camera/components/libdepthmapwrapper_secure.so
-vendor/lib64/camera/node/com.nothing.node.aimoon.so
-vendor/lib64/camera/node/com.nothing.node.b2y.so
-vendor/lib64/camera/node/com.nothing.node.beauty.so
-vendor/lib64/camera/node/com.nothing.node.bokehhdr.so
-vendor/lib64/camera/node/com.nothing.node.cfr.so
-vendor/lib64/camera/node/com.nothing.node.darkvision.so
-vendor/lib64/camera/node/com.nothing.node.dmp.so
-vendor/lib64/camera/node/com.nothing.node.filter.so
-vendor/lib64/camera/node/com.nothing.node.frmselect.so
-vendor/lib64/camera/node/com.nothing.node.frt.so
-vendor/lib64/camera/node/com.nothing.node.jpeg.so
-vendor/lib64/camera/node/com.nothing.node.jpegr.so
-vendor/lib64/camera/node/com.nothing.node.ldc.so
-vendor/lib64/camera/node/com.nothing.node.memcpy.so
-vendor/lib64/camera/node/com.nothing.node.mmf.so
-vendor/lib64/camera/node/com.nothing.node.p2y.so
-vendor/lib64/camera/node/com.nothing.node.portrait.so
-vendor/lib64/camera/node/com.nothing.node.rawhdr.so
-vendor/lib64/camera/node/com.nothing.node.rawhdrfront.so
-vendor/lib64/camera/node/com.nothing.node.rawsr.so
-vendor/lib64/camera/node/com.nothing.node.tfeportraitsupernight.so
-vendor/lib64/camera/node/com.nothing.node.tfesupernight.so
-vendor/lib64/camera/node/com.nothing.node.watermark.so
-vendor/lib64/camera/node/com.nothing.node.y2y.so
+vendor/lib64/camera/node/com.nothing.node.aimoon.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.b2y.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.beauty.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.bokehhdr.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.cfr.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.darkvision.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.dmp.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.filter.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.frmselect.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.frt.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.jpeg.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.jpegr.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.ldc.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.memcpy.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.mmf.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.p2y.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.portrait.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.rawhdr.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.rawhdrfront.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.rawsr.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.tfeportraitsupernight.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.tfesupernight.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.watermark.so;DISABLE_CHECKELF
+vendor/lib64/camera/node/com.nothing.node.y2y.so;DISABLE_CHECKELF
 vendor/lib64/camera/bitmlconfig.bin
 vendor/lib64/camera/camxfl115indices.bin
 vendor/lib64/camera/camxfl300v1indices.bin
@@ -494,10 +494,10 @@ vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so:vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-nothing.so
 vendor/lib64/camera/components/com.qti.node.swpnc.so
-vendor/lib64/camera/node/com.nothing.node.filtereditor.so
+vendor/lib64/camera/node/com.nothing.node.filtereditor.so;DISABLE_CHECKELF
 vendor/lib64/libmmcamera_pnc.so
 
-# Camera configs - from C5.0-261106-1007
+# Camera configs
 vendor/etc/camera/ancsat/sat_mecp.bin
 vendor/etc/camera/ancsat/sat_mecp_plus.bin
 vendor/etc/camera/facedetect/VegaDetect.model
@@ -520,7 +520,7 @@ vendor/etc/camera/vidhance.lic
 vendor/etc/camera/vidhance_calibration
 vendor/etc/camera/vidhance_calibration_Plus
 
-# Camera firmware - from C5.0-261106-1007
+# Camera firmware
 vendor/firmware/CAMERA_ICP.b00
 vendor/firmware/CAMERA_ICP.b01
 vendor/firmware/CAMERA_ICP.b02
@@ -844,16 +844,16 @@ vendor/bin/xtra-daemon
 vendor/bin/xtwifi-client
 vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc
 vendor/etc/init/loc-launcher.rc
-vendor/etc/seccomp_policy/gnss@2.0-base.policy
-vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy
-vendor/etc/seccomp_policy/gnss@2.0-xtra-daemon.policy
-vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy
+vendor/etc/seccomp_policy/gnss@2.0-base.policy;EXTRACT_ONLY
+vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy;EXTRACT_ONLY
+vendor/etc/seccomp_policy/gnss@2.0-xtra-daemon.policy;EXTRACT_ONLY
+vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy;EXTRACT_ONLY
 vendor/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml
 vendor/etc/vintf/manifest/vendor.qti.gnss-service.xml
 vendor/etc/apdr.conf
-vendor/etc/batching.conf
-vendor/etc/gnss_antenna_info.conf
-vendor/etc/gps.conf
+vendor/etc/batching.conf;EXTRACT_ONLY
+vendor/etc/gnss_antenna_info.conf;EXTRACT_ONLY
+vendor/etc/gps.conf;EXTRACT_ONLY
 vendor/etc/izat.conf
 vendor/etc/lowi.conf
 vendor/etc/sap.conf
@@ -1007,7 +1007,7 @@ vendor/lib64/libqtiidentitycredential.so
 # Kernel
 vendor/bin/early_eth.sh
 vendor/bin/init.kernel.early_boot-memory.sh
-vendor/bin/init.kernel.post_boot-memory.sh
+vendor/bin/init.kernel.post_boot-memory.sh:vendor/bin/init.kernel.post_boot-asteroids_memory.sh
 vendor/bin/init.kernel.post_boot-volcano.sh
 vendor/bin/init.kernel.post_boot-volcano_2_2_1.sh
 vendor/bin/init.kernel.post_boot-volcano_3_2_1.sh
