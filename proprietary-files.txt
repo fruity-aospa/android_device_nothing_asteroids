@@ -513,6 +513,7 @@ vendor/etc/camera/lens_distortion_calibration.bin
 vendor/etc/camera/nothing_node.bin
 vendor/etc/camera/nothing_pipeline.bin
 vendor/etc/camera/ntcamoverridesettings.txt
+vendor/etc/camera/ntcamperflocksettings.json
 vendor/etc/camera/plus_param.bin
 vendor/etc/camera/sdk_params_back.json
 vendor/etc/camera/sdk_params_front.json
