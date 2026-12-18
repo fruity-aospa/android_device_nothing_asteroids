@@ -5,4 +5,6 @@
     <bool name="config_vibrateOnIconAnimation">true</bool>
     <!-- Whether volume dialog should use background blur -->
     <bool name="config_volumeDialogUseBackgroundBlur">true</bool>
+    <!-- The panel has no memory, so AOD keeps redrawing it. Do that no faster than 60 Hz. -->
+    <integer name="config_keyguardMaxRefreshRate">60</integer>
 </resources>
