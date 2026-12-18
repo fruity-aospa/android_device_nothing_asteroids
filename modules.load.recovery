@@ -139,6 +139,7 @@ msm_show_resume_irq.ko
 nb7vpq904m.ko
 nothing_bootloader_log.ko
 nothing_check_parts.ko
+nothing_debug_control.ko
 nothing_disk_usage.ko
 nothing_error_report.ko
 nothing_readahead_trace.ko
