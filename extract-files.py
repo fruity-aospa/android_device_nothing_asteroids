@@ -130,6 +130,14 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy',
     ): blob_fixup()
         .regex_replace(r'(?m)^(_llseek|getdents64): 1\n', ''),
+    (
+        'vendor/etc/media_codecs.xml',
+        'vendor/etc/media_codecs_volcano_v1.xml',
+    ): blob_fixup()
+        .regex_replace(
+            r'( +<Include href="media_codecs_)c2_audio(\.xml" />\r?\n)',
+            r'\g<0>\1dolby_audio\2',
+        ),
     'vendor/etc/lvacfs_params/1mic/LVACFS_Configuration.txt': blob_fixup()
         .patch_file('audio/lvacfs_1mic_config.patch'),
     'vendor/etc/lvacfs_params/2mic/LVACFS_Configuration.txt': blob_fixup()
