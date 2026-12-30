@@ -602,6 +602,12 @@ vendor/lib64/libsdsprpc.so
 # Charging
 vendor/etc/charger_fw_fstab.qti
 
+# Charging HAL - Nothing Phone 3a C5.0-261106-1007
+vendor/bin/hw/vendor.noth.hardware.charge-service|aafa47d172040f9fca035fd02321b81be9472e15
+vendor/etc/init/vendor.noth.hardware.charge-service.rc|fe77a92be3d79dc6d2e68591316e59c7b13c3147
+vendor/etc/vintf/manifest/vendor.noth.hardware.charge-service.xml|afea9c205945bc73e74a82cbff1c4ab49ffbc222
+vendor/lib64/vendor.noth.hardware.charge-V1-ndk.so|ff0a2b786c5caabe7fc1ac85cc08f44642042f58
+
 # CNE
 vendor/app/CACertService/CACertService.apk
 vendor/app/CneApp/CneApp.apk;REQUIRED=CneApp.libvndfwk_detect_jni.qti_vendor_symlink

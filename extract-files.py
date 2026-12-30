@@ -93,6 +93,17 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    # Avoid racing init.aospa.perf.common.rc on the shared UFS and DM queues.
+    'vendor/bin/init.kernel.post_boot-asteroids_memory.sh': blob_fixup()
+        .regex_replace(
+            r'(?m)^\tfor dm in \$dmpts; do\n(?=\t\tif )',
+            '\tfor dm in $dmpts; do\n'
+            '\t\t# AOSPA sets the final read-ahead for these queues.\n'
+            '\t\tcase "$dm" in\n'
+            '\t\t\t/sys/block/dm-[0-9]/*|/sys/block/dm-[1-4][0-9]/*|'
+            '/sys/block/sd[a-f]/*) continue ;;\n'
+            '\t\tesac\n',
+        ),
     # The stock RC starts a daemon absent from the Asteroids vendor payload.
     'vendor/etc/init/init.vendor.wlan.rc': blob_fixup()
         .regex_replace(

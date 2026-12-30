@@ -2,4 +2,7 @@
 <resources>
     <!-- Doze: does this device support STATE_DOZE?  -->
     <bool name="doze_display_state_supported">true</bool>
+
+    <!-- Match the physical volume keys (LEFT | CENTER_VERTICAL). -->
+    <integer name="volume_dialog_gravity">19</integer>
 </resources>

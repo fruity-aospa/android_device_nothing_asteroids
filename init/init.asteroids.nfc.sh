@@ -1,32 +1,23 @@
 #!/vendor/bin/sh
 
-pbid=$(getprop ro.boot.pbid)
-sku=$(getprop ro.boot.hardware.sku)
+hwid=$(cat /sys/bus/i2c/devices/1-0008/hw_version) || exit 1
+case "$hwid" in
+    ST21)
+        case "$(getprop ro.boot.pbid)" in
+            Base) config=libnfc-hal-st21-BASE.conf ;;
+            Pro) config=libnfc-hal-st21-PRO.conf ;;
+            *) exit 1 ;;
+        esac
+        ;;
+    ST54)
+        case "$(getprop ro.boot.hardware.sku)" in
+            JPN) config=libnfc-hal-st54j-JPN.conf ;;
+            *) config=libnfc-hal-st54j-PRO.conf ;;
+        esac
+        ;;
+    *) exit 1 ;;
+esac
 
-if [ -f /sys/bus/i2c/devices/1-0008/hw_version ]; then
-    hwid=$(cat /sys/bus/i2c/devices/1-0008/hw_version)
-
-    case "$hwid" in
-        "ST21")
-            case "$pbid" in
-                "Base")
-                    setprop vendor.nfc.config_file_name "libnfc-hal-st21-BASE.conf"
-                    ;;
-                "Pro")
-                    setprop vendor.nfc.config_file_name "libnfc-hal-st21-PRO.conf"
-                    ;;
-            esac
-
-            setprop vendor.nfc_model "ST21"
-            ;;
-        "ST54")
-            if [ "$sku" = "JPN" ]; then
-                setprop vendor.nfc.config_file_name "libnfc-hal-st54j-JPN.conf"
-            else
-                setprop vendor.nfc.config_file_name "libnfc-hal-st54j-PRO.conf"
-            fi
-
-            setprop vendor.nfc_model "ST54"
-            ;;
-    esac
-fi
+# init persists these values. Never announce a model without its configuration.
+setprop vendor.nfc.config_file_name "$config" || exit 1
+setprop vendor.nfc_model "$hwid"

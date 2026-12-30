@@ -15,21 +15,12 @@ do
 		# Use pattern that won't be found in modules list so that all modules pass through grep below
 		blocklist_expr="-e %"
 	fi
-	# Filter out modules in blocklist - we would see unnecessary errors otherwise
-	load_modules=$(find ${dir} -name "*.ko" | grep -w -v ${blocklist_expr})
-	first_module=$(echo ${load_modules} | cut -d " " -f1)
-	other_modules=$(echo ${load_modules} | cut -d " " -f2-)
-	if ! ${MODPROBE} -b -s -d ${dir} -a ${first_module} > /dev/null ; then
-		continue
-	fi
-	# load modules individually in case one of them fails to init
-	for module in ${other_modules}; do
-		( ${MODPROBE} -b -s -d ${dir} -a ${module} > /dev/null ) &
-	done
-
-	wait
-
-	exit 0
+	# Use the packaged order. Android modprobe tries every positional argument
+	# and returns failure if any requested module failed to load.
+	[ -s "${dir}/modules.load" ] || continue
+	load_modules=$(grep -w -v ${blocklist_expr} "${dir}/modules.load")
+	[ -n "$load_modules" ] || continue
+	exec "$MODPROBE" -b -s -d "$dir" -a $load_modules > /dev/null
 done
 
 exit 1
