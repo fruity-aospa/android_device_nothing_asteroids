@@ -115,6 +115,16 @@ blob_fixups: blob_fixups_user_type = {
             r'    oneshot\n',
             '',
         ),
+    # init.qcom.rc copies the published variant into read-only properties.
+    # Publish once after reading the VIDC SKU, never at service start.
+    'vendor/bin/init.qti.media.sh': blob_fixup()
+        .patch_file('media/init.qti.media.sh.patch'),
+    'vendor/etc/init/init.qti.media.rc': blob_fixup()
+        .regex_replace(
+            r'(?m)^    setprop ro\.media\.xml_variant\.codecs(?:_performance)? '
+            r'\$\{vendor\.media\.target_variant\}\n',
+            '',
+        ),
     'vendor/bin/init.qti.kernel.sh': blob_fixup()
         .regex_replace(r'(?m)^start_msm_irqbalance\n', ''),
     (

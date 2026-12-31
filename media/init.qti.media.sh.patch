@@ -1,0 +1,19 @@
+diff --git a/init.qti.media.sh b/init.qti.media.sh
+index ae8b1d1..7fa9a13 100755
+--- a/init.qti.media.sh
++++ b/init.qti.media.sh
+@@ -116,10 +116,11 @@ case "$target" in
+                 #if [ $build_codename -le "14" ]; then
+                     setprop vendor.netflix.bsp_rev "Q7635-39449-1"
+                 #fi
+-                setprop vendor.media.target_variant "_volcano_v0"
+-                sku_ver=`cat /sys/devices/platform/soc/aa00000.qcom,vidc/sku_version` 2> /dev/null
+-                if [ $sku_ver -eq 1 ]; then
++                sku_ver=$(cat /sys/devices/platform/soc/aa00000.qcom,vidc/sku_version 2>/dev/null)
++                if [ "$sku_ver" = 1 ]; then
+                     setprop vendor.media.target_variant "_volcano_v1"
++                else
++                    setprop vendor.media.target_variant "_volcano_v0"
+                 fi
+                 ;;
+             657|658)
