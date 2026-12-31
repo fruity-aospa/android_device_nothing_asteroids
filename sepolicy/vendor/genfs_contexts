@@ -3,6 +3,7 @@ genfscon proc /charger   u:object_r:vendor_proc_power_supply:s0
 genfscon proc /charger/usb_charger_en u:object_r:vendor_proc_power_supply:s0
 genfscon proc /touchpanel/TP_charger_flags   u:object_r:vendor_proc_power_supply:s0
 genfscon sysfs /class/power_supply/battery u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /class/qcom-battery/wireless_fw_version u:object_r:vendor_sysfs_battery_supply:s0
 
 # Boot log completion
 genfscon sysfs /devices/virtual/NT/NT_reserve_kernel_log/boot_stage_systemserver u:object_r:vendor_sysfs_boot_log:s0
