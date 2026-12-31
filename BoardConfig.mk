@@ -241,6 +241,7 @@ $(call soong_config_set,ufsbsg,ufsframework,bsg)
 
 # SELinux
 TARGET_SEPOLICY_DIR := pineapple
+BOARD_SEPOLICY_M4DEFS += target_asteroids_atfwd=true
 include hardware/nothing/config.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 
