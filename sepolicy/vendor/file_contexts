@@ -48,6 +48,7 @@
 
 # Vibrator
 /dev/aac_richtap                                                           u:object_r:aac_richtap_device:s0
+/sys/devices/platform/soc/8c0000\.qcom,qupv3_1_geni_se/884000\.i2c/i2c-8/8-005f/leds/vibrator_nt/(chip_id|f0|lk_f0)    u:object_r:vendor_sysfs_vibrator:s0
 
 # Vendor init scripts
 /(vendor|system/vendor)/bin/system_dlkm_asteroids_modprobe\.sh             u:object_r:vendor_modinstall-sh_exec:s0
