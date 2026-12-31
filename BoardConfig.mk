@@ -111,6 +111,10 @@ TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
 # Graphics
 TARGET_USES_VULKAN := true
 
+# Init
+# Neither Asteroids SKU has the CVP device or driver.
+$(call soong_config_set_bool,qcom_init,skip_cvp,true)
+
 # Kernel
 BOARD_KERNEL_CMDLINE := \
     firmware_class.path=/vendor/firmware,/vendor/firmware_mnt/image \
