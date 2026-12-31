@@ -8,6 +8,9 @@ TARGET_BOARD_PLATFORM := volcano
 TARGET_KERNEL_VERSION := 6.1
 TARGET_USES_KERNEL_PLATFORM := false
 
+# Nothing's ufs_qcom driver does not advertise UFSHCD_CAP_CLK_SCALING.
+TARGET_PERF_NO_STORAGE_SCALING := true
+
 # QTI components
 TARGET_COMMON_QTI_COMPONENTS := \
     alarm \
